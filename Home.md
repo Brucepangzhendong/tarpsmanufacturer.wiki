@@ -1,4 +1,4 @@
-# Welcome to Shandong HongKing(Group) Co., Ltd. : Your Trusted Tarps Manufacturer
+# Welcome to Shandong HongKing(Group) Co., Ltd. : Your Trusted 
 
 At Shandong HongKing(Group) Co., Ltd. , we are passionate about delivering high-quality tarps that meet the diverse needs of businesses and individuals. With our extensive industry experience and commitment to excellence, we have become a trusted name in the tarps manufacturing industry.
 
